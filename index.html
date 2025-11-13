@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PomodoroApp</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <h1>Pomodoro Timer</h1>
+
+  <div id="timer">25:00</div>
+
+  <!--contol  buttons-->
+
+  <div>
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+    <button id="reset">Reset</button>
+  </div>
+
+  <!-- Mode buttons -->
+  <div>
+    <button id="pomodoro">Pomodoro</button>
+    <button id="shortBreak">Short Break</button>
+    <button id="longBreak">Long Break</button>
+  </div>
+
+  <!-- Settings Panel -->
+  <div id="settings"
+    style="margin-top:20px; padding:15px; border:1px solid #ccc; border-radius:10px; background:#f9f9f9; max-width:400px;">
+    <h3>Customize Your Timer</h3>
+
+    <!-- Pomodoro -->
+    <div>
+      <label>Pomodoro Color:</label>b
+      <input type="color" id="pomodoroColorPicker" value="#ffe5e5">
+      <label>Pomodoro Music:</label>
+      <input type="file" id="pomodoroMusicPicker" accept="audio/*">
+    </div>
+
+    <!-- Short Break -->
+    <div>
+      <label>Short Break Color:</label>
+      <input type="color" id="shortBreakColorPicker" value="#e5ffe5">
+      <label>Short Break Music:</label>
+      <input type="file" id="shortBreakMusicPicker" accept="audio/*">
+    </div>
+
+    <!-- Long Break -->
+    <div>
+      <label>Long Break Color:</label>
+      <input type="color" id="longBreakColorPicker" value="#e5f0ff">
+      <label>Long Break Music:</label>
+      <input type="file" id="longBreakMusicPicker" accept="audio/*">
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
